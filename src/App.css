@@ -1,38 +1,63 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
+/* Fondo blanco para toda la página */
 .App-header {
-  background-color: #282c34;
+  background-color: white;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  color: #333; /* Texto en gris oscuro para que se lea bien */
+}
+
+/* Foto sin bordes y sin vueltas */
+.foto-perfil {
+  height: 350px;
+  width: 350px;
+  border-radius: 50%; /* Si la quieres circular, si la quieres cuadrada quita esta línea */
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+.titulo-negro {
+  color: black;
+  margin-bottom: 5px;
+}
+
+.texto-alumno {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+/* Contenedor para que los links salgan uno arriba del otro */
+.contenedor-vertical {
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* Espacio entre los dos botones */
+  width: 250px;
+}
+
+.link-linkedin {
+  color: #0077b5; /* Azul LinkedIn */
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.link-linkedin:hover {
+  text-decoration: underline;
+}
+
+.btn-docs {
+  background-color: #333;
   color: white;
+  padding: 12px 20px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  text-align: center;
+  transition: 0.3s;
 }
 
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.btn-docs:hover {
+  background-color: #555;
 }
